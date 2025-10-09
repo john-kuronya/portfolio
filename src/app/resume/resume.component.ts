@@ -11,7 +11,7 @@ import { Component } from '@angular/core';
         I’m a new MEAN-stack web developer with a strong IT operations background. I build accessible,
         well tested Angular front-ends and Node/Express APIs backed by MongoDB. Highlights include
         responsive UIs, CI-ready pipelines, and performance-minded features.
-        I have approximately twenty years of hands-on, personal, and formal classroom related knowledge, I have a strong skill set in identifying,
+        I have several years of hands-on, personal, and formal classroom related knowledge, I have a strong skill set in identifying,
         maintaining and managing information technology issues. I am thoroughly prepared to meet a majority of the information technology service related issues
         encountered in today’s corporate environment.
       </p>
@@ -68,7 +68,7 @@ import { Component } from '@angular/core';
 <p>September 2024 – March 2026</p>
 
 <h3>Northampton Community College</h3>
-<p><strong>Associates – Web Development</strong></p>
+<p><strong>Associates in Applied Science – Web Development</strong></p>
 <p>May 2022 – May 2023</p>
 
 <h3>Network Learning Institute</h3>
@@ -76,7 +76,7 @@ import { Component } from '@angular/core';
 <p>2010 – 2011</p>
 
 <h3>Lehigh Carbon Community College</h3>
-<p><strong>AAS – Computer Forensics, Network Security</strong></p>
+<p><strong>Associates in Applied Science – Computer Forensics, Network Security</strong></p>
 <p>2003 – 2005</p>
 
       <p class="mt">

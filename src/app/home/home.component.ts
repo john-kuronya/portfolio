@@ -17,7 +17,7 @@ import { Component } from '@angular/core';
           </p>
           <div class="cta">
             <a routerLink="/" class="btn btn--primary">View Featured Work</a>
-            <a href="#" class="btn btn--ghost">Download Résumé</a>
+            <a href="#" class="btn btn--ghost">Download Resume</a>
           </div>
           <ul class="badges" aria-label="Key skills">
             <li>Angular</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Jest/TDD</li>
@@ -38,7 +38,7 @@ import { Component } from '@angular/core';
         My background in operations taught me to value reliability, clear documentation, and
         thoughtful automation. Today, I bring that mindset to every project: clean architecture,
         strong typing with TypeScript, end-to-end testing, and CI-ready code. I’ve delivered REST
-        services, component libraries, responsive front-ends, and data-driven features—always
+        services, component libraries, responsive front-ends, and data-driven features, always
         prioritizing performance and maintainability. I gravitate toward Angular for its structure
         and tooling, and I lean on Node/Express and MongoDB for rapid, schema-flexible APIs. When
         teamwork calls, I communicate clearly, break down problems, and write code that others enjoy
