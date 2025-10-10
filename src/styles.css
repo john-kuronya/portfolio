@@ -25,25 +25,18 @@
 /* Larger default font size if user zooms */
 html { font-size: 100%; } /* don’t clamp; let the browser/OS handle scaling */
 
-
-/* =========================================================
-   Theme Tokens (Light by default + Dark via media query)
-   Keep variable names used across components: --bg, --panel, --text,
-   --muted, --brand, --brand-2, --border, plus --link, --shadow
-   ========================================================= */
-
 :root {
   color-scheme: light dark;
 
   /* LIGHT THEME */
   --bg:     #ffffff;   /* page background */
-  --panel:  #f8fafc;   /* cards/sections */
-  --text:   #0f172a;   /* slate-900 */
-  --muted:  #475569;   /* slate-600 */
-  --brand:  #4f46e5;   /* indigo-600 */
-  --brand-2:#14b8a6;   /* teal-500 */
-  --border: #e2e8f0;   /* slate-200 */
-  --link:   #1d4ed8;   /* blue-700 */
+  --panel:  #f8fafc;
+  --text:   #0f172a;
+  --muted:  #475569;
+  --brand:  #4f46e5;
+  --brand-2:#14b8a6;
+  --border: #e2e8f0;
+  --link:   #1d4ed8;
   --shadow:
     0 1px 2px rgba(2, 6, 23, 0.08),
     0 8px 24px rgba(2, 6, 23, 0.06);
@@ -52,14 +45,14 @@ html { font-size: 100%; } /* don’t clamp; let the browser/OS handle scaling */
 /* Auto dark when OS prefers it */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg:     #0b1020;  /* deep navy, true dark */
-    --panel:  #141a2f;  /* elevated surfaces */
-    --text:   #eef2ff;  /* indigo-50 */
-    --muted:  #c7d2fe;  /* indigo-200 */
-    --brand:  #8da2fb;  /* lighter brand for contrast on dark */
-    --brand-2:#2dd4bf;  /* bright accent on dark */
-    --border: #263056;  /* visible but subtle */
-    --link:   #93c5fd;  /* sky-300 */
+    --bg:     #0b1020;
+    --panel:  #141a2f;
+    --text:   #eef2ff;
+    --muted:  #c7d2fe;
+    --brand:  #8da2fb;
+    --brand-2:#2dd4bf;
+    --border: #263056;
+    --link:   #93c5fd;
     --shadow:
       0 1px 2px rgba(0, 0, 0, 0.60),
       0 10px 30px rgba(0, 0, 0, 0.45);
