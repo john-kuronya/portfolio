@@ -9,8 +9,7 @@ import { Component } from '@angular/core';
         <h1 id="resume-title">John Kuronya</h1>
         <p class="resume__subtitle">Full-Stack Web Developer · IT Specialist</p>
         <div class="resume__actions">
-          <!-- Update the href to match your actual file location -->
-          <a href="resume/john-kuronya-resume.docx"
+          <a href="John-Kuronya-Resume.docx"
              download="John-Kuronya-Resume.docx"
              class="btn btn--primary">Download Resume</a>
         </div>
