@@ -1,3 +1,7 @@
+/* =========================================================
+   Accessibility & Utilities
+   ========================================================= */
+
 /* Strong, consistent focus outlines (keyboard-friendly) */
 :focus { outline: 3px solid transparent; }
 :focus-visible { outline: 3px solid #ffd166; outline-offset: 2px; }
@@ -18,17 +22,139 @@
   }
 }
 
-/* High contrast theme tokens (pair with a toggle) */
-:root {
-  --bg: #0f1221; --panel: #161a31; --text: #ffffff; --muted: #cfd4ff;
-  --brand: #7c9cff; --brand-2: #00d1b2; --border: #2a2f55;
-}
-
-:root.theme-light {
-  --bg: #ffffff; --panel: #f7f8fb; --text: #151826; --muted: #4a4f6a;
-  --brand: #243bff; --brand-2: #008c7f; --border: #d9dcee;
-}
-
-/* Respect larger default font size if user zooms */
+/* Larger default font size if user zooms */
 html { font-size: 100%; } /* don’t clamp; let the browser/OS handle scaling */
 
+
+/* =========================================================
+   Theme Tokens (Light by default + Dark via media query)
+   Keep variable names used across components: --bg, --panel, --text,
+   --muted, --brand, --brand-2, --border, plus --link, --shadow
+   ========================================================= */
+
+:root {
+  color-scheme: light dark;
+
+  /* LIGHT THEME */
+  --bg:     #ffffff;   /* page background */
+  --panel:  #f8fafc;   /* cards/sections */
+  --text:   #0f172a;   /* slate-900 */
+  --muted:  #475569;   /* slate-600 */
+  --brand:  #4f46e5;   /* indigo-600 */
+  --brand-2:#14b8a6;   /* teal-500 */
+  --border: #e2e8f0;   /* slate-200 */
+  --link:   #1d4ed8;   /* blue-700 */
+  --shadow:
+    0 1px 2px rgba(2, 6, 23, 0.08),
+    0 8px 24px rgba(2, 6, 23, 0.06);
+}
+
+/* Auto dark when OS prefers it */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:     #0b1020;  /* deep navy, true dark */
+    --panel:  #141a2f;  /* elevated surfaces */
+    --text:   #eef2ff;  /* indigo-50 */
+    --muted:  #c7d2fe;  /* indigo-200 */
+    --brand:  #8da2fb;  /* lighter brand for contrast on dark */
+    --brand-2:#2dd4bf;  /* bright accent on dark */
+    --border: #263056;  /* visible but subtle */
+    --link:   #93c5fd;  /* sky-300 */
+    --shadow:
+      0 1px 2px rgba(0, 0, 0, 0.60),
+      0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* Manual overrides (optional): add class to <html> or <body> */
+:root.theme-light {
+  --bg:     #ffffff;
+  --panel:  #f8fafc;
+  --text:   #0f172a;
+  --muted:  #475569;
+  --brand:  #4f46e5;
+  --brand-2:#14b8a6;
+  --border: #e2e8f0;
+  --link:   #1d4ed8;
+  --shadow:
+    0 1px 2px rgba(2, 6, 23, 0.08),
+    0 8px 24px rgba(2, 6, 23, 0.06);
+}
+
+:root.theme-dark {
+  --bg:     #0b1020;
+  --panel:  #141a2f;
+  --text:   #eef2ff;
+  --muted:  #c7d2fe;
+  --brand:  #8da2fb;
+  --brand-2:#2dd4bf;
+  --border: #263056;
+  --link:   #93c5fd;
+  --shadow:
+    0 1px 2px rgba(0, 0, 0, 0.60),
+    0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================================================
+   Base Elements
+   ========================================================= */
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--brand); }
+a:focus-visible { outline-color: var(--brand-2); }
+
+hr, .divider { border: none; border-top: 1px solid var(--border); }
+
+img, svg, video, canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.muted, .subtitle, figcaption { color: var(--muted); }
+
+/* Optional helper classes used by components */
+.panel, .card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+/* Buttons (base styles; component-level styles can extend these) */
+.btn {
+  display: inline-block;
+  font-weight: 600;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: .6rem 1rem;
+  transition: transform .12s ease, background .12s ease, border-color .12s ease, color .12s ease;
+  color: var(--text);
+  background: transparent;
+}
+.btn:hover { transform: translateY(-1px); }
+
+.btn--primary {
+  background: var(--brand);
+  border-color: transparent;
+  color: #0f1221; /* readable over the brand color in both themes */
+}
+.btn--primary:hover { filter: brightness(1.05); }
+
+.btn--ghost:hover {
+  border-color: var(--brand);
+  /* subtle tint that works in light/dark */
+  background: color-mix(in oklab, var(--brand) 12%, transparent);
+}
