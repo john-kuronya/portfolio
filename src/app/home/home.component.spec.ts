@@ -1,4 +1,3 @@
-// src/app/home/home.component.spec.ts
 import { Component } from '@angular/core';
 import { TestBed, ComponentFixture } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
@@ -49,7 +48,6 @@ describe('HomeComponent (standalone)', () => {
   });
 
   it('should navigate to /404 when "View Featured Work" is clicked', async () => {
-    // anchor uses routerLink="/404"
     const linkDe = fixture.debugElement.query(By.css('a[routerLink="/404"]'));
     expect(linkDe).toBeTruthy();
 
@@ -60,7 +58,6 @@ describe('HomeComponent (standalone)', () => {
   });
 
   it('should have a downloadable resume link that opens in a new tab with noopener', () => {
-    // anchor has download attr + target="_blank" + rel="noopener"
     const resumeDe = fixture.debugElement.query(By.css('a[download]'));
     expect(resumeDe).toBeTruthy();
 
@@ -68,7 +65,6 @@ describe('HomeComponent (standalone)', () => {
     expect(a.getAttribute('download')).toBeTruthy();
     expect(a.target).toBe('_blank');
     expect((a.rel || '').toLowerCase()).toContain('noopener');
-    // href becomes absolute in tests; just assert it ends with .docx
     expect(decodeURIComponent(a.href).toLowerCase()).toContain('resume.docx');
   });
 });
