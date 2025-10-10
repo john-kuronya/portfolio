@@ -12,19 +12,25 @@ import { Component } from '@angular/core';
         <article class="card">
           <h2>In-N-Out-Books API</h2>
           <p>RESTful API with Node/Express and MongoDB; Jest tests and GitHub Actions CI.</p>
-          <a href="#" aria-disabled="true">Live Demo</a>
+          <a href="https://in-n-out-books-ur2q.onrender.com" target="_blank" rel="noopener noreferrer">
+          In-N-Out-Books
+          </a>
         </article>
 
         <article class="card">
-          <h2>Pets-R-Us Portal</h2>
-          <p>Angular app with routing, forms, and accessibility improvements; mobile-first design.</p>
-          <a href="#" aria-disabled="true">Case Study</a>
+          <h2>Restful API Code</h2>
+          <p>The code for the In-N-Out-Books project. </p>
+          <a href="https://github.com/john-kuronya/In-N-Out-Books" target="_blank" rel="noopener noreferrer">
+          In-N-Out-Books Code
+          </a>
         </article>
 
         <article class="card">
           <h2>Portfolio Site</h2>
-          <p>This site—MEAN stack, semantic HTML, keyboard navigation, and route announcements.</p>
-          <a routerLink="/home">Go Home</a>
+          <p>This site, a MEAN stack application, features semantic HTML, keyboard navigation, and route announcements.</p>
+          <a href="https://github.com/john-kuronya/portfolio" target="_blank" rel="noopener noreferrer">
+          Portfolio Code
+          </a>
         </article>
       </div>
     </section>

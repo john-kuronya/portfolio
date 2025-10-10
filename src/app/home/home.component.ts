@@ -16,8 +16,12 @@ import { Component } from '@angular/core';
             and deploying to cloud environments.
           </p>
           <div class="cta">
-            <a routerLink="/" class="btn btn--primary">View Featured Work</a>
-            <a href="#" class="btn btn--ghost">Download Resume</a>
+            <a routerLink="/404" class="btn btn--primary">View Featured Work</a>
+            <a href="/John Kuronya Resume.docx"
+              download="John Kuronya Resume.docx"
+              target="_blank"
+              rel="noopener"
+              class="btn btn--ghost">Download Resume</a>
           </div>
           <ul class="badges" aria-label="Key skills">
             <li>Angular</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Jest/TDD</li>

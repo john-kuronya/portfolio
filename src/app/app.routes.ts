@@ -12,6 +12,9 @@ export const routes: Routes = [
   { path: 'about', component: AboutComponent },
   { path: 'projects', component: ProjectsComponent },
 
-  // Catch-all
-  { path: '**', component: NotFoundComponent },
+  // explicit 404 route
+  { path: '404', component: NotFoundComponent },
+
+  // catch-all -> redirect to /404
+  { path: '**', redirectTo: '404' },
 ];
