@@ -19,7 +19,7 @@ import { RouterLink } from '@angular/router';
           </p>
           <div class="cta">
             <a routerLink="404" class="btn btn--primary">View Featured Work</a>
-            <a href="resume/John-Kuronya-Resume.docx"
+            <a href="John-Kuronya-Resume.docx"
               download="John-Kuronya-Resume.docx"
               class="btn btn--ghost">
               Download Resume

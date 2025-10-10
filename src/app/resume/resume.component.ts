@@ -80,8 +80,8 @@ import { Component } from '@angular/core';
 <p>2003 – 2005</p>
 
       <p class="mt">
-        <a href="/John Kuronya Resume.docx"
-              download="John Kuronya Resume.docx"
+        <a href="John-Kuronya-Resume.docx"
+              download="John-Kuronya-Resume.docx"
               target="_blank"
               rel="noopener"
               class="btn btn--ghost">Download Resume</a>
